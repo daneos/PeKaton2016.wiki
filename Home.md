@@ -15,13 +15,13 @@ WEWNĘTRZNY SYSTEM DLA FIRMY
 ***
 * lista userow http://localhost:8000/api/rest/v1/users/[session-id]/
 * dane o userze http://localhost:8000/api/rest/v1/users/[session-id]/[user-id]/
-* lista pokoi http://localhost:8000/api/rest/v1/rooms/<session-id>/
-* dane o pokoju http://localhost:8000/api/rest/v1/rooms/<session-id/<room-id>/
-* rezerwacja pokoju http://localhost:8000/api/rest/v1/rooms/<session-id>/<room-id>/register?start=<timestamp>&end=<timestamp>
-* lista miejsc parkingowych http://localhost:8000/api/rest/v1/parkspots/<session-id>/
-* zajecie miejsca parkingowego http://localhost:8000/api/rest/v1/parkspots/<session-id>/<parkspot-id>/take/
-* zwolnienie miejsca parkingowego http://localhost:8000/api/rest/v1/parkspots/<session-id>/<parkspot-id>/free/
-* lista kuponow na zarcie http://localhost:8000/api/rest/v1/food/<session-id>/
-* dane kuponu na zarcie http://localhost:8000/api/rest/v1/food/<session-id>/<ticket-id>
-* lista grup projektowych http://localhost:8000/api/rest/v1/groups/<session-id>/
-* dane grupy projektowej http://localhost:8000/api/rest/v1/groups/<session-id>/<group-id>/
+* lista pokoi http://localhost:8000/api/rest/v1/rooms/[session-id]/
+* dane o pokoju http://localhost:8000/api/rest/v1/rooms/[session-id]/[room-id]/
+* rezerwacja pokoju http://localhost:8000/api/rest/v1/rooms/[session-id]/[room-id]/register?start=[timestamp]&end=[timestamp]
+* lista miejsc parkingowych http://localhost:8000/api/rest/v1/parkspots/[session-id]/
+* zajecie miejsca parkingowego http://localhost:8000/api/rest/v1/parkspots/[session-id]/[parkspot-id]/take/
+* zwolnienie miejsca parkingowego http://localhost:8000/api/rest/v1/parkspots/[session-id]/[parkspot-id]/free/
+* lista kuponow na zarcie http://localhost:8000/api/rest/v1/food/[session-id]/
+* dane kuponu na zarcie http://localhost:8000/api/rest/v1/food/[session-id]/[ticket-id]
+* lista grup projektowych http://localhost:8000/api/rest/v1/groups/[session-id]/
+* dane grupy projektowej http://localhost:8000/api/rest/v1/groups/[session-id]/[group-id]/
