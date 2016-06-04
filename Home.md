@@ -29,3 +29,5 @@ WEWNĘTRZNY SYSTEM DLA FIRMY
 * dane taska http://localhost:8000/api/rest/v1/tasks/[session-id]/[task-id]/
 * dodanie komentarza do taska http://localhost:8000/api/rest/v1/tasks/[session-id]/[task-id]/comment/?text=[comment]
 * dodanie nowego taska http://localhost:8000/api/rest/v1/tasks/[session-id]/add/?name=[text]&description=[text]&start=[timestamp]&deadline=[timestamp]
+* aktualizacja taska http://localhost:8000/api/rest/v1/tasks/[session-id]/[task-id]/update/[ P A R A M E T R Y]
+Dostepne parametry: name, description, deadline, done, add_member, role (parametry sa opcjonalne, ale jesli uzyty jest add_member to musi wystapic tez role)
