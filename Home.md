@@ -35,6 +35,6 @@ Dostepne parametry: name, description, deadline, done, add_member, role (paramet
 * dawanie punktow http://localhost:8000/api/rest/v1/users/[session-id]/[user-id]/kudos/?points=[points] (aktualny uzytkownik przekazjue punkty uzytkownikowi spod user-id)
 * lista eventow http://localhost:8000/api/rest/v1/events/[session-id]/
 * dane eventu http://localhost:8000/api/rest/v1/events/[session-id]/[event-id]/
-* dodanie nowego eventu http://localhost:8000/api/rest/v1/events/[session-id]/add/?name=[text]&note=[text]&start=[timestamp]&end=[timestamp]&place_int=[room-id] _ALBO_ place_ext=[text]&private=[true/false]
+* dodanie nowego eventu http://localhost:8000/api/rest/v1/events/[session-id]/add/?name=[text]&note=[text]&start=[timestamp]&end=[timestamp]&place_int=[room-id] _ALBO_ place_ext=[text]&private=[true/false]&type=[event-type-id]
 * aktualizacja eventu http://localhost:8000/api/rest/v1/events/[session-id]/[task-id]/update/[ P A R A M E T R Y]
-Dostepne parametry: name, note, start, end, place_int, place_ext, private, add_member, role (parametry sa opcjonalne, ale jesli uzyty jest add_member to musi wystapic tez role)
+Dostepne parametry: name, note, start, end, place_int, place_ext, private, type, add_member, role (parametry sa opcjonalne, ale jesli uzyty jest add_member to musi wystapic tez role)
