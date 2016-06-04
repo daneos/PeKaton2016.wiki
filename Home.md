@@ -25,3 +25,7 @@ WEWNĘTRZNY SYSTEM DLA FIRMY
 * dane kuponu na zarcie http://localhost:8000/api/rest/v1/food/[session-id]/[ticket-id]
 * lista grup projektowych http://localhost:8000/api/rest/v1/groups/[session-id]/
 * dane grupy projektowej http://localhost:8000/api/rest/v1/groups/[session-id]/[group-id]/
+* lista taskow http://localhost:8000/api/rest/v1/tasks/[session-id]/
+* dane taska http://localhost:8000/api/rest/v1/tasks/[session-id]/[task-id]/
+* dodanie komentarza do taska http://localhost:8000/api/rest/v1/tasks/[session-id]/[task-id]/comment/?text=[comment]
+* dodanie nowego taska http://localhost:8000/api/rest/v1/tasks/[session-id]/add/?name=[text]&description=[text]&start=[timestamp]&deadline=[timestamp]
