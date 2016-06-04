@@ -13,8 +13,8 @@ WEWNĘTRZNY SYSTEM DLA FIRMY
 * punkty za pomoc (nagroda specjalna, max 5 na pracownika)
 
 ***
-* lista userow http://localhost:8000/api/rest/v1/users/<session-id>/
-* dane o userze http://localhost:8000/api/rest/v1/users/<session-id>/<user-id>/
+* lista userow http://localhost:8000/api/rest/v1/users/[session-id]/
+* dane o userze http://localhost:8000/api/rest/v1/users/[session-id]/[user-id]/
 * lista pokoi http://localhost:8000/api/rest/v1/rooms/<session-id>/
 * dane o pokoju http://localhost:8000/api/rest/v1/rooms/<session-id/<room-id>/
 * rezerwacja pokoju http://localhost:8000/api/rest/v1/rooms/<session-id>/<room-id>/register?start=<timestamp>&end=<timestamp>
