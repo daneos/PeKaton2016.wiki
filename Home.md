@@ -33,6 +33,7 @@ WEWNĘTRZNY SYSTEM DLA FIRMY
 Dostepne parametry: name, description, deadline, done, add_member, role (parametry sa opcjonalne, ale jesli uzyty jest add_member to musi wystapic tez role)
 * lista rol uzytkownikow http://localhost:8000/api/rest/v1/roles/[session-id]/
 * dawanie punktow http://localhost:8000/api/rest/v1/users/[session-id]/[user-id]/kudos/?points=[points] (aktualny uzytkownik przekazjue punkty uzytkownikowi spod user-id)
+* lista eventow http://localhost:8000/api/rest/v1/events/[session-id]/
 * dane eventu http://localhost:8000/api/rest/v1/events/[session-id]/[event-id]/
 * dodanie nowego eventu http://localhost:8000/api/rest/v1/events/[session-id]/add/?name=[text]&note=[text]&start=[timestamp]&end=[timestamp]&place_int=[room-id] _ALBO_ place_ext=[text]&private=[true/false]
 * aktualizacja eventu http://localhost:8000/api/rest/v1/events/[session-id]/[task-id]/update/[ P A R A M E T R Y]
