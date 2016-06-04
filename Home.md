@@ -40,3 +40,4 @@ Dostepne parametry: name, description, deadline, done, add_member, role (paramet
 Dostepne parametry: name, note, start, end, place_int, place_ext, private, type, add_member, role (parametry sa opcjonalne, ale jesli uzyty jest add_member to musi wystapic tez role)
 * lista typow eventow http://localhost:8000/api/rest/v1/events/[session-id]/types/
 * dane typu eventu http://localhost:8000/api/rest/v1/events/[session-id]/types/[event-type-id]/
+* wylogowanie localhost:8000/api/rest/v1/logout/[session-id]/
