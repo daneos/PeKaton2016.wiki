@@ -43,3 +43,4 @@ Dostepne parametry: name, note, start, end, place_int, place_ext, private, type,
 * wylogowanie localhost:8000/api/rest/v1/logout/[session-id]/
 * lista wiadomosci dla aktualnego uzytkownika http://localhost:8000/api/rest/v1/messages/[session-id]/
 * dane wiadomosci http://localhost:8000/api/rest/v1/messages/[session-id]/1/
+* wyslanie wiadomosci http://localhost:8000/api/rest/v1/messages/[session-id]/write/?to=[user-id]&text=[text]
