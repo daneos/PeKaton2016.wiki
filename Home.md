@@ -41,3 +41,5 @@ Dostepne parametry: name, note, start, end, place_int, place_ext, private, type,
 * lista typow eventow http://localhost:8000/api/rest/v1/events/[session-id]/types/
 * dane typu eventu http://localhost:8000/api/rest/v1/events/[session-id]/types/[event-type-id]/
 * wylogowanie localhost:8000/api/rest/v1/logout/[session-id]/
+* lista wiadomosci dla aktualnego uzytkownika http://localhost:8000/api/rest/v1/messages/[session-id]/
+* dane wiadomosci http://localhost:8000/api/rest/v1/messages/[session-id]/1/
